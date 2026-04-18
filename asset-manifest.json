@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/Blogging_Platform/static/css/main.2dd632d4.css",
+    "main.js": "/Blogging_Platform/static/js/main.9dff686f.js",
+    "index.html": "/Blogging_Platform/index.html",
+    "main.2dd632d4.css.map": "/Blogging_Platform/static/css/main.2dd632d4.css.map",
+    "main.9dff686f.js.map": "/Blogging_Platform/static/js/main.9dff686f.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.2dd632d4.css",
+    "static/js/main.9dff686f.js"
+  ]
+}
